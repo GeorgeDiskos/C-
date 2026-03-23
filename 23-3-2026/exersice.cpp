@@ -17,7 +17,7 @@ int main(){
     cin >> number;
 
     cout << "the sum of all digits is " << sum_digit(number);
-
+    cout << "hello";
     
     return 0;
 }
