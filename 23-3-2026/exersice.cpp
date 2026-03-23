@@ -18,5 +18,6 @@ int main(){
 
     cout << "the sum of all digits is " << sum_digit(number);
 
+    
     return 0;
 }
