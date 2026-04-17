@@ -25,7 +25,7 @@ int main() {
 
     int result = find_number(input);
 
-    cout << "Result: " << result << endl;
+    cout << "The anwer is: "
 
     return 0;
 }
