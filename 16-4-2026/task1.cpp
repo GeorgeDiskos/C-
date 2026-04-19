@@ -1,15 +1,13 @@
 #include <iostream>
-
 using namespace std;
 
 int main() {
     long long n;
     int count = 0;
 
-    cout << "Εισάγετε έναν ακέραιο αριθμό: ";
+    cout << "Give a Number: ";
     cin >> n;
 
-    
     if (n == 0) {
         count = 1;
     } else {
@@ -18,14 +16,11 @@ int main() {
             n = -n;
         }
 
-        
         while (n > 0) {
             n = n / 10; 
             count++;   
         }
     }
-
-    cout << "Ο αριθμός των ψηφίων είναι: " << count << endl;
-
+    cout << "The amount of digits is: " << count << endl;
     return 0;
 }
