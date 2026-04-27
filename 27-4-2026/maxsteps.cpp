@@ -18,5 +18,5 @@ int main(){
             maxsteps = steps[i];
         }
     }
-    cout << "max steps: " << maxsteps;
+    cout << "max daily steps: " << maxsteps;
 }
