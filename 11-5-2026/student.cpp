@@ -1,5 +1,6 @@
 #include <iostream>
 #include <vector>
+#include <print>
 using namespace std;
 
 class Student{
@@ -75,5 +76,7 @@ int main(){
     
     Phone p2("samsung","aaa", 5);
     cout << "the name is: "<< student1.returnname() << "\nthe age is: " << student1.returnage();
+    printf("hello world");
+    
     return 0;
 }
