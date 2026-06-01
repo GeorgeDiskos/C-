@@ -90,7 +90,9 @@ int main(){
     p1.printProductInfo();
 
     Product* list[3] = {&p1,&p2,&p3};
+
     cout << "In our shop we have: " << endl;
+
     for(const Product* p : list){
         if(p->getstock() > 0){
             cout << p->getname() << endl;
